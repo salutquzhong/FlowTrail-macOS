@@ -1,0 +1,18 @@
+# Build & packaging outputs
+.build/
+dist/
+*.zip
+*.sha256
+*.dmg
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode / SwiftPM
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
